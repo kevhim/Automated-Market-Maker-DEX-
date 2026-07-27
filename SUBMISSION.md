@@ -1,6 +1,7 @@
 # 🎓 Project Submission Package: AetherSwap AMM DEX
 
 **Project Name**: AetherSwap - Automated Market Maker & Decentralized Exchange  
+**Intern ID**: `CITS7292`  
 **Portfolio Slot**: Project 2 / DeFi Financial Engine  
 **Author**: Yash Sharma  
 **Date**: July 27, 2026  

@@ -1,5 +1,7 @@
 # 🌿 AetherSwap: Automated Market Maker (AMM) & Decentralized Exchange
 
+**Intern ID**: `CITS7292`
+
 AetherSwap is an EVM-compatible **Automated Market Maker (AMM)** and decentralized exchange (DEX) built using the Constant Product Formula ($x \cdot y = k$). It allows seamless token swapping, automated liquidity provisioning, and LP token yield generation with 0.3% protocol fee accrual.
 
 ---
